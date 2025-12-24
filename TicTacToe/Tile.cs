@@ -2,11 +2,11 @@
 
 public class Tile
 {
-    private int X { get; set; }
-    private int Y { get; set; }
-    public Tile(int x, int y)
+    // private int X { get; set; }
+    // private int Y { get; set; }
+    public CellState Glyph { get; private set; }
+    public Tile(CellState glyph = CellState.None)
     {
-        X = x;
-        Y = y;
+        Glyph = glyph;
     }
 }
